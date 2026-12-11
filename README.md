@@ -147,4 +147,6 @@ Full setup for ChatGPT, Claude Desktop, VS Code, and n8n AI Agents: **[removebac
 - **Pricing & Cost Calculator:** [https://removebackground.dev/pricing](https://removebackground.dev/pricing)
 - **Cheapest Background Removal APIs (2027):** [https://removebackground.dev/guides/cheapest-background-removal-apis](https://removebackground.dev/guides/cheapest-background-removal-apis)
 - **Photoroom API Alternative:** [https://removebackground.dev/guides/photoroom-api-alternative](https://removebackground.dev/guides/photoroom-api-alternative)
+- **remove.bg Moved to Canva (What Changed):** [https://removebackground.dev/guides/remove-bg-moved-to-canva](https://removebackground.dev/guides/remove-bg-moved-to-canva)
+- **Best Background Removal MCP Servers:** [https://removebackground.dev/guides/best-background-removal-mcp-servers](https://removebackground.dev/guides/best-background-removal-mcp-servers)
 - **Automate in n8n, Zapier & Make:** [https://removebackground.dev/guides/background-removal-for-n8n-zapier-make](https://removebackground.dev/guides/background-removal-for-n8n-zapier-make)
