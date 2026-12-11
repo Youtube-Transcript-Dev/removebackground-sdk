@@ -1,0 +1,34 @@
+{
+  "name": "@removebackground-dev/sdk",
+  "version": "1.0.0",
+  "description": "Official zero-dependency Node.js/TypeScript SDK and CLI for removebackground.dev — drop-in remove.bg API replacement ($0.0025-$0.00425/image).",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "bin": {
+    "removebackground": "./bin/removebackground.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "remove-background",
+    "background-removal",
+    "remove-bg",
+    "remove-bg-alternative",
+    "photoroom-alternative",
+    "image-processing",
+    "transparent-png",
+    "mcp",
+    "ai"
+  ],
+  "homepage": "https://removebackground.dev/api",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Youtube-Transcript-Dev/removebackground-sdk.git"
+  },
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  }
+}
